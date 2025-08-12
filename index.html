@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tire Service</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+</head>
+<body>
+
+<!-- Top Info Bar -->
+<div class="top-bar py-2 border-bottom">
+  <div class="container d-flex justify-content-between align-items-center flex-wrap">
+    <div class="small-text">
+      <a href="#">About Us</a> | 
+      <a href="#">My Account</a> | 
+      <a href="#">Wishlist</a> | 
+      <a href="#">Order Tracking</a>
+    </div>
+    <div class="small-text" style="color: #979696;">
+      Need help? Call Us: <a href="#" style="color: blue;">+1800 900</a> | 
+      <select style="text-decoration: none;">
+        <option> </option>
+        <option></option>
+      </select>
+      <select>
+        <option>USD</option>
+        <option></option>
+      </select>
+    </div>
+  </div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg bg-white py-3" >
+  <div class="container" style="padding: 30px;">
+    <a class="navbar-brand fw-bold text-primary" href="#">Logo</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav" >
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active text-primary" href="#" style="text-decoration: none;">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Shop</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#"></a></li>
+            <li><a class="dropdown-item" href="#"></a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Vendors</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#"></a></li>
+            <li><a class="dropdown-item" href="#"></a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="#">Contact Us</a></li>
+      </ul>
+      <div class="d-flex align-items-center contact-info">
+        <i class="bi bi-headset me-2"></i>
+        <div>
+          <span class="fw-bold text-primary" style="text-decoration: none;">1900 - 888</span><br>
+          <small>24/7 Support Center</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero-section text-center text-white d-flex align-items-center">
+  <div class="container ">
+    <h1 class="fw-bold" >Service that Suits 
+        <br>your Budget</h1>
+  <form class="d-flex mt-4 justify-content-center">
+  <div class="input-group">
+    <input type="email" class="form-control" placeholder="Your email address">
+    <button class="btn btn-primary" type="submit">Subscribe</button>
+  </div>
+</form>
+  </div>
+</section>
+
+
+
+<!-- Featured Categories Section -->
+<section class="featured-categories py-4" >
+  <div class="container" style="padding: 50px;">
+    <div class="d-flex flex-wrap align-items-center justify-content-between mb-4">
+      <h3 class="fw-bold mb-3 mb-md-0">Featured Categories</h3>
+      
+      <div class="category-nav d-flex flex-wrap gap-3 mb-3 mb-md-0">
+        <a href="#" class="category-link">Regular Services</a>
+        <a href="#" class="category-link">Modification &amp; Detailing Services</a>
+        <a href="#" class="category-link active">Tyres &amp; Wheel Alignment Services</a>
+        <a href="#" class="category-link">Roadside Assistance</a>
+      </div>
+      
+      <div class="category-arrows ms-md-auto d-flex gap-2">
+        <button class="cat-arrow-btn">&larr;</button>
+        <button class="cat-arrow-btn">&rarr;</button>
+      </div>
+    </div>
+    
+    <!-- Category Cards -->
+   <section class="service-section py-5">
+  <div class="container">
+    <div class="row g-3">
+      <div class="col-6 col-sm-4 col-md-2">
+        <div class="service-card text-center" style="background-color: #F4F6FA;">
+          <img src="img/f1.png" class="img-fluid service-icon mb-2" alt="Regular Services ">
+          <h6 class="fw">Regular Services </h6>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-md-2" >
+        <div class="service-card text-center" style="background-color: #EAF0FF;" >
+          <img src="img/f2.png" class="img-fluid service-icon mb-2" alt="Modification & detailing  services">
+          <h6 class="fw">Modification & detailing  services</h6>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-md-2">
+        <div class="service-card text-center" style="background-color: #F4F6FA;">
+          <img src="img/f3.png" class="img-fluid service-icon mb-2" alt="Tyres & Wheel Alignment Services">
+          <h6 class="fw">Tyres & Wheel Alignment Services</h6>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-md-2">
+        <div class="service-card text-center" style="background-color: #EAF0FF;" >
+          <img src="img/f4.png" class="img-fluid service-icon mb-2" alt="Roadside Assistance">
+          <h6 class="fw">Roadside Assistance</h6>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-md-2">
+        <div class="service-card text-center" style="background-color: #F4F6FA;">
+          <img src="img/f5.png" class="img-fluid service-icon mb-2" alt="Spare  Parts  &  accessories">
+          <h6 class="fw">Spare  Parts  &  accessories</h6>
+        </div>
+      </div>
+
+      <div class="col-6 col-sm-4 col-md-2">
+        <div class="service-card text-center" style="background-color: #EAF0FF" >
+          <img src="img/f6.png" class="img-fluid service-icon mb-2" alt="Repair  &  Maintenance">
+          <h6 class="fw">Repair  &  Maintenance</h6>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- services  -->
+
+<section class="garage-section">
+  <div class="garage-card">
+    <div class="garage-text">
+      <h2 class="fw-bold">Search Trusted Garages</h2>
+      <a href="#" class="garage-btn">Explore Now</a>
+    </div>
+    <div class="garage-image">
+      <img src="./img/e1.png" alt="Garage">
+    </div>
+  </div>
+
+  <div class="garage-card">
+    <div class="garage-text">
+      <h2 class="fw-bold">Search Genuine Parts</h2>
+      <a href="#" class="garage-btn">Explore Now</a>
+    </div>
+    <div class="garage-image">
+      <img src="./img/e2.png" alt="Mechanics">
+    </div>
+  </div>
+
+  <div class="garage-card">
+    <div class="garage-text">
+      <h2 class="fw-bold">Car TowingService</h2>
+      <a href="#" class="garage-btn">Explore Now</a>
+    </div>
+    <div class="garage-image">
+      <img src="./img/e3.png" alt="Fuel Station">
+    </div>
+  </div>
+</section>
+
+
+  <!-- search part -->
+
+<section class="parts-section">
+
+  <section class="bg-primary-custom py-5">
+    <div class="container" style="padding: 50px;">
+
+      <div class="d-flex flex-wrap justify-content-between align-items-center mb-4">
+        <h2 class="fw-bold text-white mb-0">FIND SPARE PARTS &<br>ACCESSORIES</h2>
+        <ul class="nav">
+          <li class="nav-item"><a class="nav-link active" href="#">CUSTOM</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">MARKET MAP</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Car Showroom</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">NEAR ME</a></li>
+        </ul>
+      </div>
+
+   
+      <div class="row g-3 align-items-center mb-4">
+        <div class="col-md-3">
+          <select class="form-select">
+            <option selected>Select Brand</option>
+          </select>
+        </div>
+        <div class="col-md-3">
+          <select class="form-select">
+            <option selected>Select Part</option>
+          </select>
+        </div>
+        <div class="col-md-3">
+          <select class="form-select">
+            <option selected>Select Product</option>
+          </select>
+        </div>
+        <div class="col-md-3">
+          <button class="btn btn-search w-100">SEARCH INVENTORY</button>
+        </div>
+      </div>
+
+    
+       <div class="row text-white contact-info">
+        <div class="col-md-6 d-flex align-items-center mb-2 mb-md-0">
+          
+          <!-- <span>Don’t see what you’re looking for? <span class="fw-bold">CONTACT US</span></span> -->
+        </div>
+        <div class="col-md-6 d-flex align-items-center">
+            <span class="me-2"><img src="./img/Group 8.png" alt=""></span>
+                      <span style="font-size: 14px;">Don’t see what you’re looking for? <span class="fw-bold" style="text-decoration: none;">CONTACT US</span></span>
+
+          <span class="me-2"><img src="./img/Group 9.png" alt=""></span>
+          <span style="font-size: 14px;">Need help visualizing your space? <span class="fw-bold" style="text-decoration: none;">WE’RE HERE TO HELP</span></span>
+        </div>
+      </div> 
+    </div>
+  </section>
+
+  <!-- Image + Text Section -->
+  <div class="container py-5">
+    <div class="row align-items-center">
+      
+      <div class="col-lg-6 mb-4 mb-lg-0 overlap-image">
+        <div class="image-wrapper">
+          <img src="./img/car-bg.jpg" alt="Car" class="img-fluid">
+        </div>
+      </div>
+
+      
+      <div class="col-lg-6">
+        <p class="text-primary mb-1">Find the best</p>
+        <h3 class="fw-bold mb-2">WE ARE CERTIFIED TO MAKE YOUR VEHICLE PERIODIC INSPECTION</h3>
+        <p class="text-muted small mb-3">
+<div class="d-flex align-items-center flex-wrap">
+  <span class="d-flex align-items-center me-4">
+    <img src="./img/Frame.png" alt="" class="me-2"> Charlotte
+  </span>
+  
+  <span class="d-flex align-items-center me-4">
+    <img src="./img/Group 12.png" alt="" class="me-2"> 841,164 SF
+  </span>
+  
+  <span class="d-flex align-items-center">
+    <img src="./img/Group 12 (1).png" alt="" class="me-2"> 33 Floors
+  </span>
+</div>
+        </p>
+        <p class="text-muted">
+          This newly constructed 33-story trophy tower measures 841,164 RSF and is located in the epicenter of Charlotte. Anchored by Bank of America, the Class A tower stands adjacent to Bank of America Stadium at the confluence of Uptown and the South End, providing walkability to premier sporting events, entertainment venues, restaurants and nightlife.
+        </p>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- slide  -->
+
+<section class="container my-5">
+  <div id="brandCarousel" class="carousel slide" data-bs-ride="false">
+    <div class="carousel-inner">
+
+         <div class="carousel-item active">
+        <div class="d-flex justify-content-center gap-4 flex-wrap">
+                    <button class="cat-arrow-btn">&larr;</button>
+
+          <img src="./img/b1.png" class="brand-logo" alt="Maruti Suzuki">
+          <img src="./img/b2.png" class="brand-logo" alt="Hyundai">
+          <img src="./img/b3.png" class="brand-logo" alt="Tata">
+          <img src="./img/b4.png" class="brand-logo" alt="BMW">
+          <img src="./img/b5.png" class="brand-logo" alt="Mercedes-Benz">
+                  <button class="cat-arrow-btn">&rarr;</button>
+        </div>       
+      </div>
+    </div>
+
+    <!-- Arrows -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#brandCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#brandCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</section>
+
+<!-- bottom card  -->
+
+<section class="container my-5">
+  <div class="row g-3 text-start">
+    
+    <div class="col-12 col-sm-6 col-md-4 col-lg">
+      <div class="feature-card">
+        <img src="./img/icon-1.svg.png" alt="100 Genuine Parts" class="feature-icon">
+        <div>
+          <div class="feature-title">100 Genuine Parts</div>
+          <p class="feature-text">Orders AED 50 or more</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg">
+      <div class="feature-card">
+        <img src="./img/icon-2.svg.png" alt="Vendors Verified" class="feature-icon">
+        <div>
+          <div class="feature-title">Vendors Verified</div>
+          <p class="feature-text">24/7 amazing services</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg">
+      <div class="feature-card">
+        <img src="./img/icon-3.svg.png" alt="Location Based services" class="feature-icon">
+        <div>
+          <div class="feature-title">Location Based services</div>
+         
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg">
+      <div class="feature-card">
+        <img src="./img/icon-4.svg.png" alt="Curated Packages" class="feature-icon">
+        <div>
+          <div class="feature-title">Curated Packages</div>
+          <p class="feature-text">Mega Discounts</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-md-4 col-lg">
+      <div class="feature-card">
+        <img src="./img/icon-5.svg.png" alt="Know your Policy" class="feature-icon">
+        <div>
+          <div class="feature-title">Know your Policy</div>
+          <p class="feature-text">Within 30 days</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- footer  -->
+
+<footer>
+  <div class="container">
+    <div class="row gy-4">
+
+   
+      <div class="col-6 col-md-2">
+        <div class="footer-logo">Logo</div>
+      </div>
+
+     
+      <div class="col-6 col-md-2">
+        <ul class="list-unstyled">
+          <li><a href="#" class="footer-link">About Us</a></li>
+          <li><a href="#" class="footer-link">Contact Us</a></li>
+        </ul>
+      </div>
+
+   
+      <div class="col-6 col-md-2">
+        <ul class="list-unstyled">
+          <li><a href="#" class="footer-link">Terms of Service</a></li>
+          <li><a href="#" class="footer-link">Cancellation Policy</a></li>
+          <li><a href="#" class="footer-link">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div class="col-6 col-md-2">
+        
+        <div class="footer-phone">
+          <img src="./img/phone-call.svg.png" alt="">1900 - 6666
+          <small>  Working 8:00 - 22:00</small>
+        </div>
+      </div>
+
+      
+      <div class="col-6 col-md-2">
+        <div class="footer-phone">
+          <img src="./img/phone-call.svg.png" alt="">1900 - 8888
+          <small> 24/7 Support Center</small>
+        </div>
+      </div>
+
+      
+      <div class="col-12 col-md-2">
+        <h6 class="fw-bold">Install App</h6>
+        <p class="mb-2 small">From App Store or Google Play</p>
+        <div class="d-flex gap-2">
+    <img src="./img/foot1.jpg" alt="App Store" class="img-fluid" style="max-height:40px;">
+    <img src="./img/foot2.jpg" alt="Google Play" class="img-fluid" style="max-height:40px;">
+  </div>
+        <p class="mt-3 mb-2 small">Secured Payment Gateways</p>
+        <div class="payment-icons d-flex gap-2 flex-wrap">
+          <img src="./img/foot3.png" alt="Visa">
+         
+        </div>
+      </div>
+
+    </div>
+<hr>
+    <!-- Footer Bottom -->
+    <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center mt-4">
+      <div>© 2024, company. All rights reserved</div>
+   <div class="text-start">
+  <p class="fw-bold mb-2">Follow Us</p>
+  <div class="d-flex mb-1">
+    <a href="#" class="social-link me-2"><i class="bi bi-facebook"></i></a>
+    <a href="#" class="social-link me-2"><i class="bi bi-twitter"></i></a>
+    <a href="#" class="social-link me-2"><i class="bi bi-instagram"></i></a>
+    <a href="#" class="social-link me-2"><i class="bi bi-pinterest"></i></a>
+    <a href="#" class="social-link"><i class="bi bi-youtube"></i></a>
+  </div>
+  <small class="text-muted">Up to 15% discount on your first subscribe</small>
+</div>
+
+
+</body>
+</html>
